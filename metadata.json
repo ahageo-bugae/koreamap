@@ -1,0 +1,6 @@
+{
+  "name": "한국지리 시군 이름 맞추기 수행평가",
+  "description": "고등학교 2학년 한국지리 수행평가를 위한 우리나라 시·군 특징 기반 4지선다 퀴즈 및 교사용 실시간 성적 관리 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
